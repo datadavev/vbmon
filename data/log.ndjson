@@ -5216,3 +5216,4 @@ HTTP Connection Error:
 {"tstamp": "2027-01-02T04:12:34+00:00", "http_latency": 1.329187048999998, "ws_latency": 0.140827747000003, "frame": "o", "msg": ""}
 {"tstamp": "2027-01-02T05:12:12+00:00", "http_latency": 1.4784728150000035, "ws_latency": 0.24527426500000615, "frame": "o", "msg": ""}
 {"tstamp": "2027-01-02T06:12:11+00:00", "http_latency": 1.5329362239999966, "ws_latency": 0.3037198300000057, "frame": "o", "msg": ""}
+{"tstamp": "2027-01-02T07:12:13+00:00", "http_latency": 1.256693630000001, "ws_latency": 0.22375114100000104, "frame": "o", "msg": ""}
